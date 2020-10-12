@@ -12,4 +12,4 @@ The BM-Segmenter projects aims to simplify image segmentation in the Bio-Medical
 
 ## State of the project
 
-This project is currently developped at [CHUV](https://www.lausanneuniversityhospital.com/home). Currently, this tools is in a experimental phase. To see the state of the implemented feature, please visit this page.
+This project is currently developped at the [Lausanne University Hospital](https://www.lausanneuniversityhospital.com/home) (known as CHUV). Currently, this tools is in a experimental phase. To see the state of the implemented feature, please visit this page.
